@@ -4,6 +4,7 @@ export const about = {
 	paragraphs: [
 		"I'm Oleksandr — Ukrainian, living in Florence, Italy. Full-stack web & mobile developer and 42 Firenze student. Curious by default: whenever I learn something new, it usually ends up implemented in one of my repos.",
 		"Since 2023 I've been living a double life: part-time Software Developer at Magenta srl by day, 42 Firenze student the rest of the time — real-world web & mobile codebases on one side, peer-reviewed C projects with zero tolerance for memory leaks on the other.",
+		"Lately my side projects have grown into things you can install: SpotiShortcut became a full desktop app, and my slop- repos are openly AI-generated experiments to test whether an idea works.",
 		"Off the keyboard I mess with cybersecurity challenges and CTFs, and do very-newbie-level repair of consoles, laptops and motherboards. Things get opened. Most of them survive.",
 	],
 	stats: [
@@ -82,6 +83,13 @@ export const timeline: TimelineEntry[] = [
 		kind: "milestone",
 		place: "42 core curriculum",
 		description: "Built minishell, cub3D and the rest of the core — shells, raycasters, threads, containers. All in C/C++, all leak-free.",
+	},
+	{
+		year: "May 2026",
+		title: "Hackathon with Diaconia Valdese",
+		kind: "milestone",
+		place: "42 Firenze",
+		description: "Built a platform for tutors and students of a community structure: events, tasks, chat and broadcasts, with Next.js, tRPC and Prisma.",
 	},
 	{
 		year: "Now",

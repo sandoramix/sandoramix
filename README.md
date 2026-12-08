@@ -28,7 +28,7 @@ console.info(`Hello World!`);
 - 🏫 Studying at [42Firenze](https://42firenze.it) — peer-to-peer, no teachers, just code and grit
 - 🌐 Personal website → **[sandoramix.dev](https://sandoramix.dev)**
 - 🔐 Cybersecurity enthusiast — CTF & challenges
-- 🔧 Repair technician hobbyist *(laptops, motherboards, mobile)*
+- 🔧 Repair technician hobbyist *(laptops, consoles, motherboards, mobile)*
 - 📍 Florence, Italy
 
 ---
@@ -151,9 +151,9 @@ A **raycasting 3D engine** in C from scratch — Wolfenstein-style. No libraries
 <td colspan="2" width="33.33%">
 
 ### 🎵 [SpotiShortcut](https://github.com/Sandoramix/spotishortcut)
-Global **keyboard shortcuts** for Spotify — save, skip, control without switching focus.
+Desktop app with **global hotkeys** for Spotify, a mini player and playlist tools. [Website](https://sandoramix.github.io/spotishortcut/)
 
-`Python` · `Productivity`
+`Python` · `Svelte` · `Windows & Linux`
 
 </td>
 
@@ -168,7 +168,10 @@ Pick a **random person** from a list — perfect for peer evals, standups, and g
 
 <td colspan="2" width="33.33%">
 
-<!-- Empty spacer cell -->
+### 🔭 [campus-lens](https://github.com/Sandoramix/campus-lens)
+Explore a **42 campus** through the 42 API: filters, exams, projects and cursus progress.
+
+`Python` · `Flask` · `42 API`
 
 </td>
 </tr>
