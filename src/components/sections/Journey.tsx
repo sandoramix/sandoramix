@@ -17,6 +17,8 @@ export const Journey: FC = () => {
 	const { scrollYProgress } = useScroll({
 		target: listRef,
 		container: container ?? undefined,
+		// The container ref belongs to a parent: it is only attached by the time passive effects run.
+		layoutEffect: false,
 		offset: ["start 80%", "end 60%"],
 	});
 	const lineScale = useSpring(scrollYProgress, { stiffness: 80, damping: 25 });

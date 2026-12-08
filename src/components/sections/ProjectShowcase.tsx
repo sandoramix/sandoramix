@@ -28,6 +28,8 @@ const ProjectRow: FC<{ project: Project; flipped: boolean }> = ({ project, flipp
 	const { scrollYProgress } = useScroll({
 		target: rowRef,
 		container: container ?? undefined,
+		// The container ref belongs to a parent: it is only attached by the time passive effects run.
+		layoutEffect: false,
 		offset: ["start end", "end start"],
 	});
 	const previewY = useTransform(scrollYProgress, [0, 1], [36, -36]);
