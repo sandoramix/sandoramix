@@ -13,6 +13,10 @@ const TAG_CATEGORIES: Record<string, TagCategory> = {
 
 	"Next.js": "framework",
 	React: "framework",
+	"React Native": "framework",
+	Svelte: "framework",
+	Flask: "framework",
+	"Node.js": "framework",
 	TailwindCSS: "framework",
 
 	Vercel: "infra",

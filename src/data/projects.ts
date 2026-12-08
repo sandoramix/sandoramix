@@ -41,6 +41,52 @@ export const projects: Project[] = [
 		preview: { type: "browser", url: "rf4it.sandoramix.dev", monogram: "RF4IT" },
 	},
 	{
+		title: "SpotiShortcut",
+		tagline: "Global hotkeys for Spotify",
+		description:
+			"Desktop app for Windows and Linux: like, add to playlist, skip, seek and change volume with global hotkeys. It also has a mini player, a shortcut recorder, playlist sorting, Liked Songs splitting and listening history, lives in the tray and updates itself.",
+		tags: ["Python", "Svelte", "TailwindCSS", "Spotify API", "Desktop App", "Windows & Linux"],
+		githubUrl: "https://github.com/Sandoramix/spotishortcut",
+		liveUrl: "https://sandoramix.github.io/spotishortcut/",
+		accent: "#22c55e",
+		preview: {
+			type: "terminal",
+			command: "python run.py --cli",
+			output: ["<alt>+<ctrl>+<l>   →  toggleLiked", "<ctrl>+<f1>        →  addToPlaylist", "<media_play_pause> →  playPause", "<pause>            →  hotkeys on/off"],
+		},
+	},
+	{
+		title: "Skipper",
+		tagline: "Your phone is the remote",
+		description:
+			"Skip, scrub, pause and go fullscreen on a video playing on an Android phone or in a Chrome/Brave tab. Signed commands travel over six redundant paths, from local Wi-Fi to Bluetooth. An AI-generated experiment, to find out whether the idea works.",
+		tags: ["TypeScript", "Android", "Chrome Extension", "WebRTC", "MQTT", "Bluetooth", "AI-generated"],
+		githubUrl: "https://github.com/Sandoramix/slop-remote-relay",
+		liveUrl: "https://sandoramix.github.io/slop-remote-relay/",
+		accent: "#38bdf8",
+		preview: { type: "browser", url: "sandoramix.github.io/slop-remote-relay", monogram: "SKIP" },
+	},
+	{
+		title: "Magpie",
+		tagline: "Self-hosted link archive",
+		description:
+			"Share a link from Instagram, TikTok, YouTube and more: a server you run keeps the media, caption and context, and an Android app lets you file and search it. An AI-generated experiment, provided as-is.",
+		tags: ["TypeScript", "React Native", "Node.js", "PostgreSQL", "Docker", "Self-hosted", "AI-generated"],
+		githubUrl: "https://github.com/Sandoramix/slop-magpie",
+		accent: "#c084fc",
+		preview: { type: "browser", url: "github.com/sandoramix/slop-magpie", monogram: "MAGPIE" },
+	},
+	{
+		title: "Campus Lens",
+		tagline: "42 API explorer",
+		description:
+			"Flask web app on top of the 42 API: filter a campus's students by any field, compare exams and projects, follow cursus progress, browse a project graph and export the results.",
+		tags: ["Python", "Flask", "JavaScript", "42 API", "Web App", "42 School"],
+		githubUrl: "https://github.com/Sandoramix/campus-lens",
+		accent: "#facc15",
+		preview: { type: "browser", url: "localhost:8080" },
+	},
+	{
 		title: "42-findmypeer",
 		tagline: "Campus radar",
 		description:
@@ -90,20 +136,6 @@ export const projects: Project[] = [
 			type: "terminal",
 			command: "ls projects/",
 			output: ["libft/      ft_printf/  get_next_line/  push_swap/", "pipex/      philosophers/  minishell/   cub3D/", "cpp_modules/  inception/  ft_containers/", "norminette: OK · valgrind: 0 leaks"],
-		},
-	},
-	{
-		title: "SpotiShortcut",
-		tagline: "Spotify without window focus",
-		description:
-			"A lightweight Python background tool that binds global keyboard shortcuts to Spotify actions — like/save, skip, play/pause — so playback control never needs window focus.",
-		tags: ["Python", "Productivity Tool", "OS Automation", "Spotify API", "Background Service", "Desktop Utility"],
-		githubUrl: "https://github.com/Sandoramix/spotishortcut",
-		accent: "#22c55e",
-		preview: {
-			type: "terminal",
-			command: "python spotishortcut.py",
-			output: ["[init]   connected to Spotify API", "[hotkey] ctrl+alt+l  →  like current track", "[hotkey] ctrl+alt+→  →  next track", "[daemon] running in background..."],
 		},
 	},
 ];
