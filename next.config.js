@@ -18,6 +18,20 @@ const config = {
     defaultLocale: "en",
   },
 
+  async headers() {
+    return [
+      {
+        // Always revalidate so a replaced avatar shows up everywhere quickly.
+        source: "/avatar.png",
+        locale: false,
+        headers: [
+          { key: "Cache-Control", value: "public, max-age=0, must-revalidate" },
+          { key: "Access-Control-Allow-Origin", value: "*" },
+        ],
+      },
+    ];
+  },
+
   eslint: {
     ignoreDuringBuilds: true,
   },
